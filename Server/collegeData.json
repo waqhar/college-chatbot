@@ -1,0 +1,37 @@
+{
+  "collegeName": "Government First Grade College, Raichur",
+  "established": "2006",
+  "affiliation": "Raichur University",
+  "location": "Nijalingappa Colony, Raichur, Karnataka – 584101",
+  "contact": {
+    "phone": "08532-220542",
+    "email": "principal@gfgcraichur@gmail.com"
+  },
+  "timings": "9:00 AM – 4:00 PM (Monday to Saturday)",
+  "courses": {
+    "UG": [
+      "B.A",
+      "B.Sc",
+      "B.Com",
+      "BCA",
+      "BBM"
+    ],
+    "PG": [
+      "M.Com",
+      "M.Sc (Mathematics)"
+    ]
+  },
+  "admission": {
+    "UG": "Passed 10+2 (PUC/CBSE/ISC) from recognized board.",
+    "PG": "Bachelor's degree in relevant field.",
+    "process": "Admissions are merit-based as per government norms."
+  },
+  "fees": {
+    "BA": "₹5,000 – ₹10,000 per year",
+    "BSc": "₹8,000 – ₹15,000 per year",
+    "BCom": "₹6,000 – ₹12,000 per year",
+    "BCA": "₹10,000 – ₹20,000 per year",
+    "BBM": "₹8,000 – ₹15,000 per year",
+    "MCom": "₹12,000 – ₹18,000 per year"
+  }
+}
